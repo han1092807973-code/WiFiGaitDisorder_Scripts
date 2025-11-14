@@ -11,7 +11,7 @@ sample_shift = 8; % shift between time windows
 freq = 1:1:70; % frequencies in the spectrogram
 nPCA = 5; % number of PCA components
 fft_mtx = exp(-1j*2*pi*freq'*ts*(0:floor(time_window/ts)-1));
-wifi_csi = load("/home/mingzhe/data_collection/mat_file/11_14_no_3.mat");
+wifi_csi = load("/home/mingzhe/data_collection/mat_file/11_14_ep_1.mat");
 %wifi_csi = load("../Dataset/Arthritis__QVJXZZ__2__1.mat");
 % wifi_csi = load("/home/mingzhe/linux-80211n-csitool-supplementary/matlab/sample_data/test.dat");
 %in the original file it is wifi_csi.csi_total
